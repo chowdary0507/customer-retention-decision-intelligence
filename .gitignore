@@ -9,15 +9,17 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Data
+# Raw dataset - download separately
 data/raw/*
-data/processed/*
 !data/raw/.gitkeep
-!data/processed/.gitkeep
 
-# Models
+# Keep required processed data files
+
+# Models - keep only the dashboard and training prerequisites
 models/*.pkl
 models/*.joblib
+!models/logistic_regression.pkl
+!models/preprocessor.pkl
 
 # System
 .DS_Store
