@@ -251,5 +251,5 @@ streamlit run app/dashboard.py
 - Deploy the dashboard for external access.
 
 ## Author
-
+MASTANAIAH RAYANI
 B.Tech Computer Science and Engineering  Specialization: Data Science and Machine Learning
